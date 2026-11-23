@@ -17,14 +17,11 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="TheVoice.bg",The Voice TV (720p)
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
 
-#EXTINF:-1 tvg-id="FOX News Now (720p)",FOX News Now (720p)
-https://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MyZenTV.fr" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Undefined",MyZen TV (1080p)
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8
-
 #EXTINF:0,Релакс
 http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
+
+#EXTINF:-1 tvg-id="Nostalgia.ru@SD",Ностальгия (576p)
+http://176.118.197.101/Nostalgiya/index.m3u8
 
 # ===== Music =====
 
@@ -42,19 +39,19 @@ https://autopilot.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 group-title="Детские",Союзмультфильм
 http://194.26.229.213/souzmultfilm/index.m3u8
 
+#EXTINF:-1 tvg-id="Detskoekino.ru@International",Детское кино (720p)
+https://kino-1.catcast.tv/content/40427/index.m3u8
+
 # ===== Cinema (Russian) =====
 
 #EXTINF:-1, Кино-1
 http://kino-1.catcast.tv/content/38617/index.m3u8
 
-#EXTINF:-1 tvg-id="Cinema.ru@SD",Cinema
-https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD" group-title="Каналы тест",Mosfilm Gold Collection (576p)
-http://hls127.freeott.top:8080/Mosfilm/video.m3u8
-
 #EXTINF:-1 tvg-id="Retro.ru@SD",Retro (576p)
 http://stream.mcquack.net/191/index.m3u8
+
+#EXTINF:-1 tvg-id="Retro.ru@SD",Retro (576p)
+http://176.118.197.101/Retro/index.m3u8
 
 #EXTINF:-1 tvg-id="StarCinema.ru@SD",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
@@ -74,44 +71,38 @@ http://176.118.197.101/KinoTvHD/playlist.m3u8
 #EXTINF:-1 tvg-id="KinoHit.ru@SD",KinoHit (576p)
 http://stream.mcquack.net/126/index.m3u8
 
+#EXTINF:-1 tvg-id="KinoHit.ru@SD",KinoHit (576p)
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+
 #EXTINF:-1 tvg-id="Kinokomedija.ru@SD",Kinokomedija (576p)
 http://stream.mcquack.net/265/index.m3u8
+
+#EXTINF:-1 tvg-id="Kinokomedija.ru@SD",Kinokomedija (576p)
+http://176.118.197.101/Kinokomediya/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinomix.ru@SD",Kinomix (576p)
 http://93.170.254.17/Kinomiks/index.m3u8
 
-#EXTINF:-1 tvg-id="Kinopokaz.ru@HD",Kinopokaz HD (1080p)
-http://hls127.freeott.top:8080/Kinopokaz_HD/video.m3u8
-
-#EXTINF:-1 tvg-id="Kinopremyera.ru@SD",Kinopremyera (1080p)
-http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
-
 #EXTINF:-1 tvg-id="Kinosemja.ru@SD",Kinosemja (576p)
 http://stream.mcquack.net/170/index.m3u8
 
-#EXTINF:-1 tvg-id="Kinoseriya.ru@SD",Kinoseriya (1080p)
-http://hls127.freeott.top:8080/Kinoseriya_HD/video.m3u8
-
-#EXTINF:-1 tvg-id="Kinosvidanie.ru@SD",Kinosvidanie (576p)
-http://5.188.159.128:8070/kinosvidanie/index.m3u8
+#EXTINF:-1 tvg-id="Kinosemja.ru@SD",Kinosemja (1080p)
+http://185.121.1.163:8083/Kinosemya/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinouzhas.ru@SD",Kinouzhas (576p)
 http://stream.mcquack.net/278/index.m3u8
 
-#EXTINF:-1 tvg-id="NasheLubimoeKino.ru@SD",Nashe Lubimoe Kino (576p)
-http://hls127.freeott.top:8080/Lubimoe_Kino/video.m3u8
-
-#EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD",Nashe Novoe Kino (1080p)
-http://hls127.freeott.top:8080/Nashe_Novoe_Kino_HD/video.m3u8
-
 #EXTINF:-1 tvg-id="RodnoeKino.ru@SD",Rodnoe Kino (576p)
 http://stream.mcquack.net/242/index.m3u8
 
-#EXTINF:-1 tvg-id="Nostalgia.ru@SD",Nostalgia (576p)
-http://hls127.freeott.top:8080/Nostalgiya/video.m3u8
+#EXTINF:-1 tvg-id="RodnoeKino.ru@SD",Rodnoe Kino (576p)
+http://176.118.197.101/RodnoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="Evrokino.ru@HD",Evrokino HD (1080p)
 http://stream.mcquack.net/385/index.m3u8
+
+#EXTINF:-1 tvg-id="Evrokino.ru@SD",Evrokino (576p)
+http://176.118.197.101/Evrokino/index.m3u8
 
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
 http://188.113.190.12/329/index.m3u8
@@ -122,17 +113,23 @@ http://stream.mcquack.net/107/index.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru@SD",Russkiy roman (576p)
 http://stream.mcquack.net/266/index.m3u8
 
-#EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe
-https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="vijuPlusMegahit.ru@HD",viju+ Megahit HD (1080p)
 http://stream.mcquack.net/200/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuPlusMegahit.ru@HD",viju+ Megahit HD (1080p)
+http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuPlusPremiere.ru@HD",viju+ Premiere HD (1080p)
 http://stream.mcquack.net/202/index.m3u8
 
+#EXTINF:-1 tvg-id="vijuPlusPremiere.ru@HD",viju+ Premiere HD (1080p)
+http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
+
 #EXTINF:-1 tvg-id="AmediaHit.ru@SD",Amedia Hit (1080p)
 http://stream.mcquack.net/162/index.m3u8
+
+#EXTINF:-1 tvg-id="AmediaHit.ru@SD",Amedia Hit (1080p)
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 
 #EXTINF:-1 tvg-id="KapitanFantastika.ru@SD",Kapitan Fantastika (1080p)
 http://stream.mcquack.net/144/index.m3u8
@@ -158,68 +155,20 @@ http://stream.mcquack.net/75/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusComedy.ru@HD",viju+ Comedy HD (1080p)
 http://stream.mcquack.net/201/index.m3u8
 
+#EXTINF:-1 tvg-id="vijuPlusComedy.ru@HD",viju+ Comedy HD (1080p)
+http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
+
 #EXTINF:-1 tvg-id="vijuPlusPlanet.ru@HD",viju+ Planet HD (1080p)
 http://stream.mcquack.net/240/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuPlusSerial.ru@HD",viju+ Serial HD (1080p)
 http://stream.mcquack.net/311/index.m3u8
 
+#EXTINF:-1 tvg-id="vijuPlusSerial.ru@HD",viju+ Serial HD (1080p)
+http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
+
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD",Silk Way Cinema (1080p)
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Retrovision
-https://lbgo.bozztv.com/07/ushba-rvision/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Retrovision Кинопанорама
-https://lbgo.bozztv.com/07/ushba-rvisionkinopanorama/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Retrovision Movies
-https://lbgo.bozztv.com/07/ushba-rvisionmovies/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Retrovision Classic
-https://lbgo.bozztv.com/07/ushba-rvisionclassic/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 1
-https://lbgo.bozztv.com/07/ushba82/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 2
-https://lbgo.bozztv.com/07/ushba-rfilrms-0/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 3
-https://lbgo.bozztv.com/07/ushba-rfilrms-a/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 4
-https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 6
-https://lbgo.bozztv.com/07/ushba-rfilrms-d/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 7
-https://lbgo.bozztv.com/07/ushba-rfilrms-e/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 8
-https://lbgo.bozztv.com/07/ushba-rfilrms-g/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 9
-https://lbgo.bozztv.com/07/ushba-rfilrms-i/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 10
-https://lbgo.bozztv.com/07/ushba-rfilrms-p/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 11
-https://lbgo.bozztv.com/07/ushba-rfilrms-v/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 12
-https://lbgo.bozztv.com/07/ushba-rfilrms-z/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 13
-https://lbgo.bozztv.com/07/ushba64/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 14
-https://lbgo.bozztv.com/07/ushba65/index.m3u8
 
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Alex.Films
 https://kinowalk.hopto.org/alex.films_live
@@ -236,6 +185,90 @@ https://kinowalk.hopto.org/cinematime_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Kinofon
 https://kinowalk.hopto.org/kinofon_live
 
+#EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD",Смотрим 100% Классика (1080p)
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru@SD",Смотрим 100% Горького (1080p)
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="Smotrim100Lyubov.ru@SD",Смотрим 100% Любовь (1080p)
+https://stream.smotrim.ru/hls2/fasttv01/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru@SD",Смотрим 100% Мужское (1080p)
+https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD",Мосфильм. Золотая коллекция (576p)
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+
+#EXTINF:-1,Любимое кино (1080p)
+http://176.118.197.101/LubimoeKino/index.m3u8
+
+#EXTINF:-1 tvg-id="Kinopremyera.ru@HD",Kinopremyera (1080p)
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+
+#EXTINF:-1 tvg-id="Kinopokaz.ru@SD",Kinopokaz (576p)
+http://176.118.197.101/Kinopokaz/index.m3u8
+
+#EXTINF:-1 tvg-id="NashKinopokaz.ru@HD",Nash Kinopokaz HD (1080p)
+http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
+
+#EXTINF:-1 tvg-id="Kinoseriya.ru@SD",Kinoseriya (1080p)
+http://176.118.197.101/Kinoseria/index.m3u8
+
+#EXTINF:-1 tvg-id="Kinosvidanie.ru@SD",Kinosvidanie (576p)
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+
+#EXTINF:-1 tvg-id="Komedia.ru@SD",Komedia (576p)
+http://176.118.197.101/Komediya/index.m3u8
+
+#EXTINF:-1 tvg-id="IllusionPlus.ru@SD",Illusion+ (576p)
+http://176.118.197.101/Illuzion+/index.m3u8
+
+#EXTINF:-1 tvg-id="MirSeriala.ru@SD",Mir Seriala (576p)
+http://176.118.197.101/MirSeriala/index.m3u8
+
+#EXTINF:-1 tvg-id="RusskiyDetektiv.ru@SD",Русский детектив (576p)
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+
+#EXTINF:-1 tvg-id="NST.ru@SD",НСТ (576p)
+http://176.118.197.101/HCT/index.m3u8
+
+#EXTINF:-1 tvg-id="NTVHit.ru@SD",НТВ Хит (576p)
+http://178.134.1.158:8081/ntvhit/index.m3u8
+
+#EXTINF:-1,Киноман (576p)
+http://185.121.1.163:8083/Kinoman/index.m3u8
+
+#EXTINF:-1 tvg-id="A2.ru@SD",Amedia 2 (576p)
+https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+
+#EXTINF:-1 tvg-id="STARTAir.ru@SD",START Air (1080p)
+http://176.118.197.101/START_AIR/index.m3u8
+
+#EXTINF:-1 tvg-id="Bollywood.ru@HD",Bollywood HD (1080p)
+http://176.118.197.101/Bollywood_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="Dorama.ru@SD",Dorama (576p)
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
+
+#EXTINF:-1 tvg-id="TV21.ru@SD",TV 21 (576p)
+http://178.134.1.158:8081/TVXXI/index.m3u8
+
+#EXTINF:-1 tvg-id="TV21International.ru@SD",TV 21 International (576p)
+http://46.53.200.153:7777/play/TV-21M/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
+http://46.53.200.153:7777/play/TV_1000/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (576p)
+http://46.53.200.153:7777/play/a01h/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuTV1000novella.ru@HD",viju TV1000 novella (576p)
+http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuTV1000romantica.ru@HD",viju TV1000 romantica (576p)
+http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
+
 # ===== Cinema (Ukrainian) =====
 
 #EXTINF:-1 tvg-id="EnterFilm.ua@SD",Enter-Film (1080p)
@@ -243,9 +276,6 @@ http://stream.mcquack.net/322/index.m3u8
 
 #EXTINF:-1 tvg-id="FilmUALive.ua@SD",FilmUA Live
 https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FilmUADrama.ua@SD",FilmUADrama (1080p)
-http://88.99.215.227/FilmUADrama/index.m3u8
 
 #EXTINF:-1 tvg-id="Kino1.ua@SD",Kino 1 (1080p)
 http://stream.mcquack.net/395/index.m3u8
@@ -262,22 +292,5 @@ http://stream.mcquack.net/446/index.m3u8
 #EXTINF:-1 tvg-id="NasheLubimoeKinoUkraine.ua@SD",Nashe Lubimoe Kino Ukraine (1080p)
 http://stream.mcquack.net/456/index.m3u8
 
-#EXTINF:-1 tvg-id="ViasatKino.ua@SD",Viasat Kino
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ni90cmFja3MtdjFhMS9tb25vLm0zdTg%2FbGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5NzA2MyZzdD1IMENxaGExNldkUTV0YWFSaW04QWlR&master=104
-
-#EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD",Viasat Kino Action
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ny90cmFja3MtdjFhMS9tb25vLm0zdTg%2FbGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5OTA0MiZzdD1tVWRSQVFvbDY4SHVMTEc2MENpeTFn&master=105
-
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD",Viasat Kino Comedy
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ%3D%3D&master=249
-
-#EXTINF:-1 tvg-id="ViasatKinoWorld.ua@SD",Viasat Kino World
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ%3D%3D&master=102
+#EXTINF:-1 tvg-id="FilmUADrama.ua@SD",FilmUA Drama (1080p)
+https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
