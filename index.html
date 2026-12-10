@@ -3,11 +3,15 @@
   <head>
     <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Alex Shel</title>
+    <title>Aleksandr Shelemetev - Senior Backend Engineer (Python), Agentic Engineering</title>
+    <meta
+      name="description"
+      content="Senior backend engineer: Python, Django, PostgreSQL. Builds and verifies AI agent workflows with Claude Code: rule-based AI code review, an MCP server, multi-agent orchestration, team enablement."
+    />
     <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
 
     <link
-      href="https://fonts.googleapis.com/css?family=Roboto+Mono&display=swap"
+      href="https://fonts.googleapis.com/css?family=Roboto+Mono&amp;display=swap"
       rel="stylesheet"
     />
     <style>
@@ -47,9 +51,6 @@
         min-width: 8em;
         padding: 0.1em;
       }
-      .thumb {
-        width: 40em;
-      }
     </style>
     <link rel="stylesheet" media="print" href="print.css" />
   </head>
@@ -57,104 +58,183 @@
   <body>
     <h1>Aleksandr Shelemetev /egno/</h1>
     <p class="no-print"><a href="#contacts">Contacts</a></p>
-    <div class="wrapper">
+    <div>
       <div>
-        <img class="image--float" src="images/as0013.jpg" />
-        <h2>Profile</h2>
+        <img class="image--float" src="images/as0013.jpg" alt="Portrait of Aleksandr Shelemetev" />
+        <h2>Senior Backend Engineer: Python, agentic engineering</h2>
         <p>
-          Experienced software engineer based in Bulgaria, with a career spanning multiple roles, including software developer, analyst, system administrator, DBA, and project manager since the 1990s. Holds an engineering degree (1994) and continually updates skills, most recently with Python, PostgreSQL, and Haskell.
-        </p>
-        <p>Currently a Senior Software Engineer at Gcore, and actively studying Haskell through the University of Helsinki.</p>
-        <p>Over the past year, I have focused extensively on integrating AI into my everyday engineering workflow to enhance productivity and code quality.</p>
-      </div>
-
-      <div>
-        <h2>Technical Skills</h2>
-        <p>AI & Tools: Claude Code, LLM-driven development, Automated TDD
-        <p>
-          Backend: Python, Django, Celery, Flask, asyncIO, Go, REST API, GraphQL, Java, Haskell, .NET, C++
+          Senior Software Engineer at Gcore, based in Bulgaria. I work on production backends in billing and in an identity and access management (IAM) service: Python, Django, Celery, PostgreSQL.
         </p>
         <p>
-          Databases: SQL, PostgreSQL, MySQL, MS SQL, Oracle, PL/SQL, DBA, ClickHouse
+          Since January 2026 I do this work with AI agents every day. I build the tooling around the agents: a rule-based AI code review with 121 rules, a public contract-first pipeline, an MCP server, and shared skills that other engineers use.
         </p>
-        <p>DevOps: Docker, Kubernetes, DroneCI, CI/CD, Linux, Git, GitHub, GitLab, RabbitMQ, Redis, Cloud computing</p>
-        <p>Frontend: HTML, CSS, JavaScript, Node.js, Vue.js, Nuxt, Angular, d3js</p>
-        <p>Other Languages: VBA, Delphi, Pascal</p> 
-        
-        <h2>Experience</h2>
-        <h3>Software Architecture & High-Load Systems</h3>
         <p>
-          Extensive experience in designing, developing, and optimizing scalable, resilient architectures for high-load systems. 
-          Proficient in architectural patterns for distributed services, microservices, and performance-critical backends. 
-          Skilled at analyzing system bottlenecks and implementing solutions that improve throughput and reliability. 
-          Hands-on with technologies and practices supporting high availability and efficient scaling.
-        </p>
-        <h3>Industry Experience</h3>
-        <p>
-          Billing, Customer Service, Insurance, Logistics, Document Management
+          Selected results: bill calculation over 1000x faster; service activation from over 10 minutes to 4 seconds; CI pipeline from 12–16 to 6–7 minutes.
         </p>
       </div>
     </div>
 
     <hr />
-    <h2>Latest achievements</h2>
+    <h2>AI engineering work</h2>
 
     <div class="wrapper">
       <div>
-        <h3>Design by Contract (DbC) Workflow for Claude Code</h3>
+        <h3>Rule-based code review for AI agents</h3>
         <p>
-          Implemented a contract-first development workflow specifically for Claude Code. This project enables:
+          I wrote an automated review system for AI-generated code (internal).
         </p>
         <ul>
-          <li>Automated Design & Review: Streamlining the architectural phase before code is written.</li>
-          <li>Contract-First Development: Defining clear interfaces and constraints to ensure system reliability.</li>
-          <li>TDD Test Generation: Automating the creation of Test-Driven (Red-Green) Development suites based on defined contracts, significantly accelerating the development cycle.</li>
+          <li>A rulebook of 121 general, Python and Django rules. Each rule has an ID.</li>
+          <li>A judge subagent checks a branch diff against the rules and reports each violation by rule ID, so an engineer can check each finding.</li>
+          <li>The judge loads only the rules that match the changed paths. This cuts the context it reads.</li>
+          <li>Packaged as a Claude Code plugin and tuned against real pull requests. The first teammates have started to use it.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Design by Contract pipeline for Claude Code</h3>
+        <p>
+          A public multi-agent pipeline: contracts first, then failing tests, then implementation.
+        </p>
+        <ul>
+          <li>Six subagents: cycle orchestrator, contract designer, contract reviewer, test writer, implementer, implementation reviewer. One <code>/dbc</code> skill starts the cycle.</li>
+          <li>Verification: a separate reviewer agent must pass the contracts before tests are written. The implementation must pass those tests and a second independent review.</li>
         </ul>
         <p>Repo: <a href="https://github.com/egno/claude-dbc">https://github.com/egno/claude-dbc</a></p>
       </div>
       <div>
-        <h3>Acceleration of a bill calculation</h3>
+        <h3>MCP server for billing investigation</h3>
         <p>
-          Improved bill calculation performance by over 1000x and dramatically reduced database CPU utilization and lock contention.
+          I built an MCP server that lets AI agents investigate billing questions. It is read-only: its 12 tools can read billing data but cannot change it. Colleagues from two teams use it or contribute to it.
         </p>
-        <img class="image--float" src="images/img1_02.png" />
-        <p>DB CPU utilization was reduced</p>
-        <img class="image--float" src="images/img1_03.png" />
-        <p>DB locks started to look insignificant</p>
-        <img class="image--float" src="images/img1_05.png" />
       </div>
       <div>
-        <h3>Acceleration of service activation</h3>
+        <h3>Architecture Decision Records in the planning stage</h3>
         <p>
-          Reduced service activation time from over 10 minutes to just 4 seconds, greatly improving customer satisfaction.
+          Established Architecture Decision Records (ADRs) for a billing API, with a rule that states when a decision needs an ADR. An agent skill drafts the ADR during planning, for human review. 13 ADRs since April 2026: 8 by me, 5 by four colleagues.
         </p>
-        </p>Before:</p>
-        <img class="image--float" src="images/img2_01.png" />
-        <p>After:</p>
-        <img class="image--float" src="images/img2_02.png" />
+      </div>
+      <div>
+        <h3>Team enablement</h3>
+        <ul>
+          <li>Created 39 shared agent assets in three repositories: skills, commands, subagents, review guides and rule files. Five other engineers contribute to the shared agent configuration of the main service.</li>
+          <li>Built a release command that four other engineers use for deploys.</li>
+          <li>Wrote the shared agent skills for ticket writing (feature and bug descriptions). They are in the engineering handbook and the company plugin marketplace, after a cross-team review.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Daily practice</h3>
+        <ul>
+          <li>Multi-agent orchestration: a manager session delegates to subagents, with one git worktree per pull request.</li>
+          <li>Checks before a pull request: pytest, mypy, ruff, the rule-based review, and a cross-review by a second model (third-party tool).</li>
+        </ul>
       </div>
     </div>
-    <div>
-      <h3>Acceleration of project delivery</h3>
-      <p>
-        Halved CI pipeline duration from 12–16 minutes to 6–7 minutes by optimizing Drone CI configuration.
-      </p>
-      <img class="image--float" src="images/img12.png" />
+
+    <hr />
+    <h2>Measured backend results</h2>
+
+    <div class="wrapper">
+      <div>
+        <h3>Usage aggregation for non-additive billing metrics</h3>
+        <p>
+          Implemented metric-specific usage aggregation (sum, max, weighted mean) in a production billing backend, for metrics that cannot be summed, such as percentile and peak values. Regression tests cover the existing billing behavior.
+        </p>
+      </div>
+      <div>
+        <h3>Complexity gate: functions over the threshold from 45 to 35</h3>
+        <p>
+          Introduced an automated cognitive-complexity gate that checks only the changed code (complexipy, pre-commit, AI code review). It blocks regressions without a refactor sprint. Functions over the threshold went from 45 to 35 in 4 months. Hot spots were refactored from complexity 26 to 4 and from 23 to 2.
+        </p>
+      </div>
+      <div>
+        <h3>Bill calculation: over 1000x faster</h3>
+        <p>
+          Improved bill calculation performance by over 1000x. Database CPU utilization and lock contention went down.
+        </p>
+        <img class="image--float" src="images/img1_02.png" alt="Monitoring graph: queue length before and after the change" />
+        <p>DB CPU utilization was reduced</p>
+        <img class="image--float" src="images/img1_03.png" alt="Monitoring graph: database CPU utilization before and after the change" />
+        <p>DB locks started to look insignificant</p>
+        <img class="image--float" src="images/img1_05.png" alt="Monitoring graph: database locks before and after the change" />
+      </div>
+      <div>
+        <h3>Service activation: from over 10 minutes to 4 seconds</h3>
+        <p>
+          Reduced service activation time from over 10 minutes to 4 seconds.
+        </p>
+        <p>Before:</p>
+        <img class="image--float" src="images/img2_01.png" alt="Monitoring graph: service activation time before the change" />
+        <p>After:</p>
+        <img class="image--float" src="images/img2_02.png" alt="Monitoring graph: service activation time after the change" />
+      </div>
+      <div>
+        <h3>CI pipeline: from 12–16 to 6–7 minutes</h3>
+        <p>
+          Halved CI pipeline duration from 12–16 minutes to 6–7 minutes by optimizing Drone CI configuration.
+        </p>
+        <img class="image--float" src="images/img12.png" alt="CI pipeline duration before and after the change" />
+      </div>
     </div>
-  </div>
+
+    <hr />
+    <h2>Side projects</h2>
+
+    <div class="wrapper">
+      <div>
+        <h3>Self-hosted LLM experiments</h3>
+        <p>
+          Home experiments, not production: a llama.cpp server with Qwen models on a personal GPU workstation, and an open-source agent harness (opencode) tuned for the local model.
+        </p>
+        <h3>Open-source projects built with Claude Code and OpenCode</h3>
+        <p>
+          <a href="https://github.com/egno/keystrike/blob/main/README.md">keystrike</a>: an offline terminal typing tutor, published on PyPI. Also macOS utilities: <a href="https://github.com/egno/foci">foci</a> (keyboard-first window manager), <a href="https://github.com/egno/cans">cans</a> (menu bar app for Bose headphones), <a href="https://github.com/egno/progradio">progradio</a> (menu bar radio player), <a href="https://github.com/egno/vial_helper">vial_helper</a> (keymap overlay for Vial keyboards).
+        </p>
+      </div>
+    </div>
+
     <hr />
     <div class="wrapper">
       <div>
-        <h2>Professional Profiles & Publications</h2>
+        <h2>Technical Skills</h2>
+        <p>
+          AI engineering: Claude Code (subagents, skills, plugins), MCP, multi-agent orchestration, AI code review, review of AI-generated code, context management, local LLMs (llama.cpp, experiments)
+        </p>
+        <p>
+          Backend: Python, Django, DRF, Celery, asyncio, REST API, OpenAPI, pytest, mypy, ruff
+        </p>
+        <p>Data: PostgreSQL, SQL, Redis, RabbitMQ, ClickHouse</p>
+        <p>
+          Delivery: Docker, Kubernetes, GitHub Actions, Drone CI, CI/CD, Linux, Git, Sentry, Grafana
+        </p>
+        <p>Also worked with: Go, Flask, GraphQL, JavaScript, Vue.js</p>
+      </div>
+      <div>
+        <h2>Experience</h2>
+        <p>
+          Now: Senior Software Engineer at Gcore. Billing backend and an IAM service: distributed services, high load, performance work on the database and the task queue.
+        </p>
+        <p>
+          Earlier roles: software developer, analyst, system administrator, DBA, project manager. Engineering degree.
+        </p>
+        <p>
+          Industries: Billing, Customer Service, Insurance, Logistics, Document Management
+        </p>
+      </div>
+    </div>
+
+    <hr />
+    <div class="wrapper">
+      <div>
+        <h2>Professional Profiles &amp; Publications</h2>
         <ul>
           <li>
             GitHub:
-            <a href="https://github.com/egno">GitHub: egno</a>
+            <a href="https://github.com/egno">egno</a>
           </li>
           <li>
             LinkedIn:
             <a href="https://www.linkedin.com/in/ashel"
-              >LinkedIn: ashel</a
+              >ashel</a
             >
           </li>
           <li>
@@ -170,10 +250,6 @@
             <a href="https://prosql.github.io/book"
               >https://prosql.github.io/book</a
             >
-          </li>
-          <li>
-            Typing tutor:
-            <a href="https://github.com/egno/keystrike/blob/main/README.md">Keystrike</a>
           </li>
           <li>
             PyPi:
@@ -193,7 +269,7 @@
         </p>
         <p>
           email:
-          <a href="mailto:ex.lxndr@gmail.com">egno@duck.com</a>
+          <a href="mailto:egno@duck.com">egno@duck.com</a>
         </p>
       </div>
     </div>
