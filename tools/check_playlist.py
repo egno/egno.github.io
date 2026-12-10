@@ -168,6 +168,15 @@ def humanize(delta):
     return text if delta.total_seconds() >= 0 else text + " ago"
 
 
+TS_PACKET = 188
+
+
+def is_mpegts(raw):
+    """True if raw starts with several MPEG-TS packets (0x47 sync byte every 188 bytes)."""
+    packets = len(raw) // TS_PACKET
+    return packets >= 3 and all(raw[i * TS_PACKET] == 0x47 for i in range(packets))
+
+
 def probe(entry, timeout):
     """Fetch the URL and report the HTTP status / whether it looks like HLS."""
     request = urllib.request.Request(entry.url, method="GET")
@@ -188,6 +197,10 @@ def probe(entry, timeout):
                 except (OSError, EOFError):
                     pass  # truncated at 4096 bytes; the prefix check below still works
             body = raw.decode("utf-8", "replace")
+            if is_mpegts(raw):
+                # udpxy/astra-style proxies serve a raw MPEG-TS stream, not HLS.
+                return {"status": resp.status, "ok": resp.status == 200,
+                        "detail": "mpeg-ts"}
             return {
                 "status": resp.status,
                 "ok": resp.status == 200 and body.lstrip().startswith("#EXTM3U"),
@@ -296,7 +309,7 @@ def main():
 
     if args.check_links:
         failures = [r for r in rows if not r["probe"]["ok"]]
-        print("Reachability: %d/%d entries served a manifest"
+        print("Reachability: %d/%d entries served a manifest or stream"
               % (len(rows) - len(failures), len(rows)))
         print("-" * 78)
         for row in failures:
