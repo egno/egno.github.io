@@ -42,6 +42,9 @@ https://kino-1.catcast.tv/content/40427/index.m3u8
 #EXTINF:-1 tvg-id="CartoonClassics.ru@SD",Cartoon Classics (404p)
 http://88.218.242.237:8001/Cartoon_Classics
 
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Мультфильмы VHS
+https://kinowalk.hopto.org/myvhs_live
+
 # ===== Cinema (Russian) =====
 
 #EXTINF:-1, Кино-1
@@ -152,9 +155,6 @@ http://stream.mcquack.net/311/index.m3u8
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD",Silk Way Cinema (1080p)
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 
-#EXTINF:-1 group-title="Кинозалы Kinowalk",Alex.Films
-https://kinowalk.hopto.org/alex.films_live
-
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Назад в СССР
 https://kinowalk.hopto.org/backtotheussr_live
 
@@ -163,6 +163,57 @@ https://kinowalk.hopto.org/and7610_live
 
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Cinema Time
 https://kinowalk.hopto.org/cinematime_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Kinowalk
+https://kinowalk.hopto.org/kinowalk_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",MovieToper
+https://kinowalk.hopto.org/movietoper_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",TimeToMovie
+https://kinowalk.hopto.org/timetomovie_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",TimeToHorror
+https://kinowalk.hopto.org/timetohorror_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Kinolampa
+https://kinowalk.hopto.org/kinolampa_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",SerialTV
+https://kinowalk.hopto.org/serialtv_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Serial4u
+https://kinowalk.hopto.org/serial4u_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",VHS Forever
+https://kinowalk.hopto.org/vhs-forever_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Эра VHS
+https://kinowalk.hopto.org/vhs90s_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Фильмоскоп
+https://kinowalk.hopto.org/filmscope_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Комедии
+https://kinowalk.hopto.org/cmexye4ku_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",KinoMix 1
+https://kinowalk.hopto.org/yurich_kinomix_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",KinoMix 2
+https://kinowalk.hopto.org/dak3767_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Тоха Киноман
+https://kinowalk.hopto.org/kinomania_stream_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",1st_witch
+https://kinowalk.hopto.org/witch_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Фильмы и сериалы
+https://kinowalk.hopto.org/id582512126_live
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk",FilmsSerialsEveryDay
+https://kinowalk.hopto.org/filmsserialseveryday_live
 
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD",Смотрим 100% Классика (1080p)
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
@@ -278,6 +329,129 @@ https://live.antenna-tv.com/nemeckoe/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru@HD",ANTENNA Korean Cinema (1080p)
 https://live.antenna-tv.com/koreyskoe/index.m3u8
 
+#EXTINF:-1 tvg-id="Domkino.ru@SD",Dom kino (576p, alt)
+http://185.121.1.163:8083/DomKino/index.m3u8
+
+#EXTINF:-1 tvg-id="Kinouzhas.ru@SD",Kinouzhas (576p, alt)
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+
+#EXTINF:-1 tvg-id="Muzhskoekino.ru@SD",Muzhskoe kino (576p, alt)
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+
+#EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD",Nashe Novoe Kino (576p)
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
+http://185.121.1.163:8083/TV1000/index.m3u8
+
+#EXTINF:-1 tvg-id="NTVSerial.ru@SD",НТВ Сериал (576p)
+https://cdn.ntv.ru/th_serial/index.m3u8
+
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru@SD",Смотрим 100% Сериал (1080p)
+https://stream.smotrim.ru/hls3/fasttv10/playlist_3.m3u8
+
+#EXTINF:-1,КиноМеню (1080p)
+https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
+
+#EXTINF:-1,Киносезон (1080p)
+https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+
+#EXTINF:-1,Советское кино (720p)
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+
+#EXTINF:-1,Классика Кино (720p)
+https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
+
+#EXTINF:-1 tvg-id="StarFamily.ru@SD",Star Family (1080p)
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+
+#EXTINF:-1,ANTENNA Советские комедии (720p)
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+
+#EXTINF:-1,ANTENNA Советские детективы (1080p)
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+
+#EXTINF:-1,ANTENNA Российские комедии (720p)
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+
+#EXTINF:-1,ANTENNA Ретро (1080p)
+https://live.antenna-tv.com/retro-kino/index.m3u8
+
+#EXTINF:-1,ANTENNA Ретро-фантастика (1080p)
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+
+#EXTINF:-1,ANTENNA Комедии (1080p)
+https://live.antenna-tv.com/komedii/index.m3u8
+
+#EXTINF:-1,ANTENNA Семейные комедии (1080p)
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+
+#EXTINF:-1,ANTENNA Романтические комедии (720p)
+https://live.antenna-tv.com/romkom/index.m3u8
+
+#EXTINF:-1,ANTENNA Криминальные комедии (1080p)
+https://live.antenna-tv.com/krimkom/index.m3u8
+
+#EXTINF:-1,ANTENNA Мелодрамы (1080p)
+https://live.antenna-tv.com/melodramy/index.m3u8
+
+#EXTINF:-1,ANTENNA Боевики (800p)
+https://live.antenna-tv.com/boeviki/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAAdventure.ru@HD",ANTENNA Adventure (1080p)
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNACrime.ru@HD",ANTENNA Crime (1080p)
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNADetective.ru@HD",ANTENNA Detective (1080p)
+https://live.antenna-tv.com/detektivy/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD",ANTENNA Fantasy (1080p)
+https://live.antenna-tv.com/fentezi/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAWar.ru@HD",ANTENNA War (800p)
+https://live.antenna-tv.com/voennye/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD",ANTENNA Westerns (800p)
+https://live.antenna-tv.com/vesterny/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNANewReleases.ru@HD",ANTENNA New Releases (800p)
+https://live.antenna-tv.com/novinki/index.m3u8
+
+#EXTINF:-1,ANTENNA Психологические триллеры (534p)
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+
+#EXTINF:-1,ANTENNA Индийское (720p)
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+
+#EXTINF:-1,КАДР Родное (1080p)
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+
+#EXTINF:-1,КАДР Кино (800p)
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+
+#EXTINF:-1,КАДР Детектив (1080p)
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+
+#EXTINF:-1,КАДР Комедия (800p)
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+
+#EXTINF:-1,КАДР Мелодрама (960p)
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+
+#EXTINF:-1,КАДР Боевик (1080p)
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+
+#EXTINF:-1,КАДР Триллер (1080p)
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+
+#EXTINF:-1,КАДР Фантастика (1080p)
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+
+#EXTINF:-1,КАДР Ужасы (1080p)
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+
 # ===== Cinema (Ukrainian) =====
 
 #EXTINF:-1 tvg-id="EnterFilm.ua@SD",Enter-Film (1080p)
@@ -372,3 +546,19 @@ https://shift03.isp.bg/MovieStar/index.m3u8
 #EXTINF:-1 tvg-id="Nostalgia.bg@SD",Nostalgia (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://213.91.179.28:8000/play/a03q
+
+#EXTINF:-1 tvg-id="bTVComedy.bg@SD",bTV Comedy (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a04k
+
+#EXTINF:-1 tvg-id="StarCrime.bg@SD",Star Crime (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0cs
+
+#EXTINF:-1 tvg-id="StarLife.bg@SD",Star Life (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0cr
+
+#EXTINF:-1 tvg-id="DiemaFamily.bg@SD",Diema Family (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a047
