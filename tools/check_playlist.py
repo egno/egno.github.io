@@ -177,6 +177,28 @@ def is_mpegts(raw):
     return packets >= 3 and all(raw[i * TS_PACKET] == 0x47 for i in range(packets))
 
 
+PLACEHOLDER = re.compile(r"block|forbidden|unavailable|offline|geo|stub|not[-_]?found",
+                         re.IGNORECASE)
+
+
+def placeholder_redirect(original, final):
+    """The final URL if a redirect landed on a block/offline slate, else None.
+
+    Some hosts answer a refused viewer (geo-block, dead channel) with a 302 to
+    a looping "blocked"/"offline" video. That video is a valid stream, so it
+    passes every manifest check -- the redirect target is the only tell.
+    Words already in the playlist's own URL don't count.
+    """
+    if final == original:
+        return None
+    path = urllib.parse.urlsplit(final).path
+    own = urllib.parse.urlsplit(original).path
+    hit = PLACEHOLDER.search(path)
+    if hit and not PLACEHOLDER.search(own):
+        return final
+    return None
+
+
 def probe(entry, timeout):
     """Fetch the URL and report the HTTP status / whether it looks like HLS."""
     request = urllib.request.Request(entry.url, method="GET")
@@ -189,6 +211,10 @@ def probe(entry, timeout):
     context.verify_mode = ssl.CERT_NONE
     try:
         with urllib.request.urlopen(request, timeout=timeout, context=context) as resp:
+            landed = placeholder_redirect(entry.url, resp.geturl())
+            if landed:
+                return {"status": resp.status, "ok": False,
+                        "detail": "redirected to placeholder " + landed}
             raw = resp.read(4096)
             # Some origins gzip regardless of Accept-Encoding.
             if raw[:2] == b"\x1f\x8b":
