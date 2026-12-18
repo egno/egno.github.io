@@ -72,10 +72,13 @@ https://kino-1.catcast.tv/content/40427/index.m3u8
 #EXTINF:-1 tvg-id="CartoonClassics.ru@SD" group-title="FAMILY_KIDS",Cartoon Classics (404p)
 http://88.218.242.237:8001/Cartoon_Classics
 
+#EXTINF:-1 group-title="FAMILY_KIDS",Мультфильмы VHS
+https://kinowalk.hopto.org/myvhs_live
+
 # ===== Cinema (Russian) =====
 
-#EXTINF:-1 group-title="MOVIES",Alex.Films
-https://kinowalk.hopto.org/alex.films_live
+#EXTINF:-1 group-title="MOVIES",1st_witch
+https://kinowalk.hopto.org/witch_live
 
 #EXTINF:-1 tvg-id="amedia-hit" group-title="MOVIES",Amedia Hit (1080p)
 http://stream.mcquack.net/162/index.m3u8
@@ -92,11 +95,23 @@ https://live.antenna-tv.com/80s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAActionComedy.ru@HD" groups="MOVIES|COMEDY",ANTENNA Action Comedy (1080p)
 https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 
+#EXTINF:-1 tvg-id="ANTENNAAdventure.ru@HD" group-title="MOVIES",ANTENNA Adventure (1080p)
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNACrime.ru@HD" group-title="MOVIES",ANTENNA Crime (1080p)
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNADetective.ru@HD" group-title="MOVIES",ANTENNA Detective (1080p)
+https://live.antenna-tv.com/detektivy/index.m3u8
+
 #EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru@HD" group-title="MOVIES",ANTENNA Disaster Movies (720p)
 https://live.antenna-tv.com/katastrofy/index.m3u8
 
 #EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru@HD" group-title="MOVIES",ANTENNA Epics & Legends (1080p)
 https://live.antenna-tv.com/epos/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD" group-title="MOVIES",ANTENNA Fantasy (1080p)
+https://live.antenna-tv.com/fentezi/index.m3u8
 
 #EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" group-title="MOVIES",ANTENNA German Cinema (1080p)
 https://live.antenna-tv.com/nemeckoe/index.m3u8
@@ -115,6 +130,54 @@ https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 
 #EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru@HD" group-title="MOVIES",ANTENNA Korean Cinema (1080p)
 https://live.antenna-tv.com/koreyskoe/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNANewReleases.ru@HD" group-title="MOVIES",ANTENNA New Releases (800p)
+https://live.antenna-tv.com/novinki/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAWar.ru@HD" group-title="MOVIES",ANTENNA War (800p)
+https://live.antenna-tv.com/voennye/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD" group-title="MOVIES",ANTENNA Westerns (800p)
+https://live.antenna-tv.com/vesterny/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",ANTENNA Боевики (800p)
+https://live.antenna-tv.com/boeviki/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",ANTENNA Индийское (720p)
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",ANTENNA Комедии (1080p)
+https://live.antenna-tv.com/komedii/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",ANTENNA Криминальные комедии (1080p)
+https://live.antenna-tv.com/krimkom/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|DRAMA",ANTENNA Мелодрамы (1080p)
+https://live.antenna-tv.com/melodramy/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",ANTENNA Психологические триллеры (534p)
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",ANTENNA Ретро (1080p)
+https://live.antenna-tv.com/retro-kino/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",ANTENNA Ретро-фантастика (1080p)
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",ANTENNA Романтические комедии (720p)
+https://live.antenna-tv.com/romkom/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",ANTENNA Российские комедии (720p)
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",ANTENNA Семейные комедии (1080p)
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",ANTENNA Советские детективы (1080p)
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",ANTENNA Советские комедии (720p)
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
 
 #EXTINF:-1 tvg-id="blokbaster-hd" tvg-logo="https://i.imgur.com/KcOi4Os.png" group-title="MOVIES",Blokbaster HD (1080p)
 http://stream.mcquack.net/364/index.m3u8
@@ -149,6 +212,9 @@ https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="domkino" group-title="MOVIES",Dom kino (576p)
 http://stream.mcquack.net/236/index.m3u8
 
+#EXTINF:-1 tvg-id="domkino" group-title="MOVIES",Dom kino (576p, alt)
+http://185.121.1.163:8083/DomKino/index.m3u8
+
 #EXTINF:-1 tvg-id="domkino-premium" group-title="MOVIES",Dom kino Premium HD (1080p)
 http://stream.mcquack.net/108/index.m3u8
 
@@ -160,6 +226,9 @@ http://stream.mcquack.net/213/index.m3u8
 
 #EXTINF:-1 tvg-id="evrokino" group-title="MOVIES",Evrokino HD (1080p)
 http://stream.mcquack.net/385/index.m3u8
+
+#EXTINF:-1 group-title="DRAMA",FilmsSerialsEveryDay
+https://kinowalk.hopto.org/filmsserialseveryday_live
 
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" group-title="MOVIES",Indiyskoye Kino (576p)
 http://188.113.190.12/329/index.m3u8
@@ -179,8 +248,17 @@ http://stream.mcquack.net/126/index.m3u8
 #EXTINF:-1 tvg-id="Kinokomedija.ru@SD" group-title="COMEDY",Kinokomedija (576p)
 http://stream.mcquack.net/265/index.m3u8
 
+#EXTINF:-1 group-title="MOVIES",Kinolampa
+https://kinowalk.hopto.org/kinolampa_live
+
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" group-title="MOVIES",Kinomix (576p)
 http://93.170.254.17/Kinomiks/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",KinoMix 1
+https://kinowalk.hopto.org/yurich_kinomix_live
+
+#EXTINF:-1 group-title="MOVIES",KinoMix 2
+https://kinowalk.hopto.org/dak3767_live
 
 #EXTINF:-1 tvg-id="Kinopokaz.ru@SD" group-title="MOVIES",Kinopokaz (1080p)
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
@@ -203,6 +281,12 @@ https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kinouzhas" group-title="MOVIES",Kinouzhas (576p)
 http://stream.mcquack.net/278/index.m3u8
 
+#EXTINF:-1 tvg-id="kinouzhas" group-title="MOVIES",Kinouzhas (576p, alt)
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",Kinowalk
+https://kinowalk.hopto.org/kinowalk_live
+
 #EXTINF:-1 tvg-id="Komediynoe.ru@HD" group-title="COMEDY",Komediynoe HD (1080p)
 http://stream.mcquack.net/74/index.m3u8
 
@@ -214,8 +298,14 @@ http://stream.mcquack.net/73/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/412/index.m3u8
 
+#EXTINF:-1 group-title="MOVIES",MovieToper
+https://kinowalk.hopto.org/movietoper_live
+
 #EXTINF:-1 tvg-id="muzhskoe-kino" group-title="MOVIES",Muzhskoe kino (576p)
 http://stream.mcquack.net/107/index.m3u8
+
+#EXTINF:-1 tvg-id="muzhskoe-kino" group-title="MOVIES",Muzhskoe kino (576p, alt)
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="nashehd" tvg-logo="https://i.imgur.com/KO8dhi9.png" groups="MOVIES|DRAMA",Nashe HD (576p)
 http://stream.mcquack.net/217/index.m3u8
@@ -225,6 +315,9 @@ http://stream.mcquack.net/362/index.m3u8
 
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" group-title="MOVIES",Nashe Novoe Kino (1080p)
 https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" group-title="MOVIES",Nashe Novoe Kino (576p)
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="Ostrosyuzhetnoye.ru@HD" group-title="MOVIES",Ostrosyuzhetnoye HD (1080p)
 http://stream.mcquack.net/214/index.m3u8
@@ -238,6 +331,12 @@ http://stream.mcquack.net/198/index.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru@SD" group-title="MOVIES",Russkiy roman (576p)
 http://stream.mcquack.net/266/index.m3u8
 
+#EXTINF:-1 group-title="DRAMA",Serial4u
+https://kinowalk.hopto.org/serial4u_live
+
+#EXTINF:-1 group-title="DRAMA",SerialTV
+https://kinowalk.hopto.org/serialtv_live
+
 #EXTINF:-1 tvg-id="shokiruyushchee-hd" group-title="MOVIES",Shokiruyushchee HD (1080p)
 http://stream.mcquack.net/75/index.m3u8
 
@@ -247,17 +346,32 @@ https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="star-cinema" group-title="MOVIES",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="StarFamily.ru@SD" group-title="MOVIES",Star Family (1080p)
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+
+#EXTINF:-1 group-title="MOVIES",TimeToHorror
+https://kinowalk.hopto.org/timetohorror_live
+
+#EXTINF:-1 group-title="MOVIES",TimeToMovie
+https://kinowalk.hopto.org/timetomovie_live
+
 #EXTINF:-1 tvg-id="TV21.ru@SD" group-title="MOVIES",TV 21 (576p)
 http://178.134.1.158:8081/TVXXI/index.m3u8
 
 #EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru@SD" group-title="MOVIES",TV1000 Russian Kino Global (576p)
 http://213.91.179.28:8000/play/a0bx
 
+#EXTINF:-1 group-title="MOVIES",VHS Forever
+https://kinowalk.hopto.org/vhs-forever_live
+
 #EXTINF:-1 group-title="MOVIES",VHS кино
 https://kinowalk.hopto.org/and7610_live
 
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Ukraine" group-title="DRAMA",Viasat Epic Drama (576p)
 http://195.189.60.253/118/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuTV1000.ru@SD" group-title="MOVIES",viju TV1000 (576p)
+http://185.121.1.163:8083/TV1000/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" group-title="MOVIES",viju TV1000 action (1080p)
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
@@ -280,14 +394,56 @@ http://stream.mcquack.net/202/index.m3u8
 #EXTINF:-1 tvg-id="vip-serial" group-title="DRAMA",viju+ Serial HD (1080p)
 http://stream.mcquack.net/311/index.m3u8
 
+#EXTINF:-1 group-title="MOVIES",КАДР Боевик (1080p)
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",КАДР Детектив (1080p)
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",КАДР Кино (800p)
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",КАДР Комедия (800p)
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+
+#EXTINF:-1 groups="MOVIES|DRAMA",КАДР Мелодрама (960p)
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",КАДР Родное (1080p)
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",КАДР Триллер (1080p)
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",КАДР Ужасы (1080p)
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",КАДР Фантастика (1080p)
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+
 #EXTINF:-1 group-title="MOVIES",Киноман (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",КиноМеню (1080p)
+https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",Киносезон (1080p)
+https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 
 #EXTINF:-1 tvg-id="kino-tv" group-title="MOVIES",КИНОТВ
 https://vod.tuva.ru/kinotv/index.m3u8
 
+#EXTINF:-1 group-title="MOVIES",Классика Кино (720p)
+https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
+
+#EXTINF:-1 groups="MOVIES|COMEDY",Комедии
+https://kinowalk.hopto.org/cmexye4ku_live
+
 #EXTINF:-1 group-title="MOVIES",Назад в СССР
 https://kinowalk.hopto.org/backtotheussr_live
+
+#EXTINF:-1 tvg-id="NTVSerial.ru@SD" group-title="DRAMA",НТВ Сериал (576p)
+https://cdn.ntv.ru/th_serial/index.m3u8
 
 #EXTINF:-1 tvg-id="NTVHit.ru@SD" group-title="DRAMA",НТВ Хит (576p)
 http://178.134.1.158:8081/ntvhit/index.m3u8
@@ -304,8 +460,26 @@ https://stream.smotrim.ru/hls2/fasttv01/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru@SD" group-title="MOVIES",Смотрим 100% Мужское (1080p)
 https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru@SD" group-title="DRAMA",Смотрим 100% Сериал (1080p)
+https://stream.smotrim.ru/hls3/fasttv10/playlist_3.m3u8
+
 #EXTINF:-1 group-title="DRAMA",Смотрим: Честный детектив (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="MOVIES",Советское кино (720p)
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+
+#EXTINF:-1 group-title="MOVIES",Тоха Киноман
+https://kinowalk.hopto.org/kinomania_stream_live
+
+#EXTINF:-1 group-title="MOVIES",Фильмоскоп
+https://kinowalk.hopto.org/filmscope_live
+
+#EXTINF:-1 group-title="DRAMA",Фильмы и сериалы
+https://kinowalk.hopto.org/id582512126_live
+
+#EXTINF:-1 group-title="MOVIES",Эра VHS
+https://kinowalk.hopto.org/vhs90s_live
 
 # ===== Cinema (Ukrainian) =====
 
@@ -356,6 +530,10 @@ http://213.91.179.28:8000/play/a04n
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://213.91.179.28:8000/play/a04i
 
+#EXTINF:-1 tvg-id="bTVComedy.bg@SD" groups="MOVIES|COMEDY",bTV Comedy (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a04k
+
 #EXTINF:-1 tvg-id="bTVLady.bg@SD" groups="MOVIES|DRAMA",bTV Lady (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://213.91.179.28:8000/play/a05i
@@ -373,6 +551,10 @@ http://213.91.179.28:8000/play/a06b
 #EXTINF:-1 tvg-id="Diema.bg@SD" group-title="MOVIES",Diema (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://213.91.179.28:8000/play/a045
+
+#EXTINF:-1 tvg-id="DiemaFamily.bg@SD" group-title="MOVIES",Diema Family (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a047
 
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Bulgaria" groups="MOVIES|DRAMA",FILMBOX+ Emotion (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
@@ -401,6 +583,14 @@ http://213.91.179.28:8000/play/a03q
 #EXTINF:-1 tvg-id="StarChannel.bg@SD" group-title="MOVIES",Star Channel (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://213.91.179.28:8000/play/a0c9
+
+#EXTINF:-1 tvg-id="StarCrime.bg@SD" group-title="DRAMA",Star Crime (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0cs
+
+#EXTINF:-1 tvg-id="StarLife.bg@SD" group-title="DRAMA",Star Life (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0cr
 
 # ===== Cinema (International) =====
 
